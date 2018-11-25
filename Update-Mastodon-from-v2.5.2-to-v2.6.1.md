@@ -36,6 +36,7 @@ $ su - <mastodon account>
 
 ```
 ~ $ cd .rbenv/plugins/ruby-build/
+~/.rbenv/plugins/ruby-build $ git fetch
 ~/.rbenv/plugins/ruby-build $ git checkout v20181019
 ```
 
