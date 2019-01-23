@@ -10,7 +10,9 @@
 
 ## 通知カラムのクイックフィルター
 
-## えらいっ！
+## 自動折りたたみ機能のトリガー調整(フォレスドン独自)
+
+## ケダマえらいっ！
 
 - Back to the getting-started when pins the timeline. ([kedamaDQ](https://github.com/tootsuite/mastodon/pull/9561))
 - Stop GIFV timeline preview explicitly when it's opened in modal ([kedamaDQ](https://github.com/tootsuite/mastodon/pull/9749))
