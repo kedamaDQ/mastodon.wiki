@@ -8,7 +8,7 @@
 
 ![new-start-jp](https://user-images.githubusercontent.com/32974885/51754003-8fed8200-20fe-11e9-80d2-566a804d2d22.png)
 
-この画面は v2.7.0 のバージョンアップ後の初回アクセス時に__全員にもう一度表示されます__。結構大事なことが書かれているので、改めて読みなおしてみてください♪
+この画面は v2.7.0 のバージョンアップ後の初回アクセス時に __全員にもう一度表示されます__ 。結構大事なことが書かれているので、改めて読みなおしてみてください♪
 
 ## プロファイルディレクトリ
 
@@ -27,6 +27,8 @@
 ### フォロワー数制限の緩和(フォレスドン独自調整)
 
 このプロファイルディレクトリ機能で自分を表示するためには、本来は「フォロワーが10人以上いること」という条件が設定されているのですが、フォレスドンではこの条件を「フォロワーが1人以上いること」に緩和しています。フォレスドンの場合だとフォロワー10人は結構キビシイ気がしたので…… :sweat_smile: 
+
+commit: [201d33d](https://github.com/kedamaDQ/mastodon/pull/29/commits/201d33d43262aa40a35763889cc8d3f3a79420e8)
 
 ## ブーストを集約しないオプション
 
@@ -59,9 +61,15 @@
 
 今までよりもかなり早い段階で自動折りたたみが発動するため、診断メーカーの結果なんかを投げると畳まれてしまって鬱陶しいかもしれません……その場合はまた微調整するのでお気軽に言ってください！
 
+commit: [ec65338](https://github.com/kedamaDQ/mastodon/pull/29/commits/ec65338fed9b7197ffc7f0944c56d78697aadccd)
+
 ## ケダマえらいっ！
 
 褒めれ！
 
 - Back to the getting-started when pins the timeline. ([kedamaDQ](https://github.com/tootsuite/mastodon/pull/9561))
 - Stop GIFV timeline preview explicitly when it's opened in modal ([kedamaDQ](https://github.com/tootsuite/mastodon/pull/9749))
+
+## というわけで……
+
+ほんの一部のわかりやすい機能を紹介しました。他にも「これは何？」とか気がついたことがあれば、ケダマに言ってください♪ ……一生懸命調べて、がんばってお答えします :sweat_smile: 
