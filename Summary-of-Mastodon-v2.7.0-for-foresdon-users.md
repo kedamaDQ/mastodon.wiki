@@ -59,6 +59,14 @@ commit: [201d33d](https://github.com/kedamaDQ/mastodon/pull/29/commits/201d33d43
 
 これを実験的に「21行以上のトゥートは11行目以降をたたんで "もっと読む" リンクを表示する」という挙動に変更しています。
 
+折りたたまれないギリギリの20行って、これぐらいの高さです。
+
+![image](https://user-images.githubusercontent.com/32974885/51759587-e57c5b80-210b-11e9-8a7e-a2dddfed0c62.png)
+
+これに1行足して折りたたまれると10行、これぐらいの高さです。
+
+![image](https://user-images.githubusercontent.com/32974885/51759694-28d6ca00-210c-11e9-9c88-785ee988cf6d.png)
+
 今までよりもかなり早い段階で自動折りたたみが発動するため、診断メーカーの結果なんかを投げると畳まれてしまって鬱陶しいかもしれません……その場合はまた微調整するのでお気軽に言ってください！
 
 commit: [ec65338](https://github.com/kedamaDQ/mastodon/pull/29/commits/ec65338fed9b7197ffc7f0944c56d78697aadccd)
