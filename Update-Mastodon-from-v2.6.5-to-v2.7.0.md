@@ -78,7 +78,7 @@ run as root.
 # gzip /var/tmp/foresdon.jp.190127.dump
 ```
 
-# update Mastodon to v2.7。0
+# update Mastodon to v2.7.0
 
 run as mastodon user.
 
