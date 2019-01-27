@@ -157,3 +157,15 @@ run as mastodon user.
 ```
 ~/live$ RAILS_ENV=production bundle exec rails db:migrate
 ```
+
+## trouble shooting
+
+restart mastodon if got a 500 error when click "reblogged_by", "favourited_by", etc.
+
+in puma-stdout.log:
+
+```
+[f9bc0481-f4a8-43c8-8255-c4b07063f12c] method=GET path=/api/v1/statuses/101486718349584742/reblogged_by format=html controller=Api::V1::Statuses::RebloggedByAccountsController action=index status=500 error='ActiveRecord::StatementInvalid: PG::UndefinedColumn: ERROR:  column accounts.statuses_count does not exist
+[f9bc0481-f4a8-43c8-8255-c4b07063f12c] app/controllers/api/v1/statuses/reblogged_by_accounts_controller.rb:20:in `load_accounts'
+[f9bc0481-f4a8-43c8-8255-c4b07063f12c] app/controllers/api/v1/statuses/reblogged_by_accounts_controller.rb:13:in `index'
+```
