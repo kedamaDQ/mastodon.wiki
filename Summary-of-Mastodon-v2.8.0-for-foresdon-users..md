@@ -45,7 +45,7 @@
 
 Mastodon v2.8.0 の機能追加とは別に、今回フォレスドンでは以下の改造を施しました。
 
-- 新規アカウントで最初にログインした画面に「ローカルタイムライン」も表示されるようにしました ([commit: 05421b8](https://github.com/kedamaDQ/mastodon/pull/32/commits/05421b8969c2857fa7cf388d4456162dc95e0a68))
+- 新規アカウントで一番最初にログインした時の画面に「ローカルタイムライン」も表示されるようにしました ([commit: 05421b8](https://github.com/kedamaDQ/mastodon/pull/32/commits/05421b8969c2857fa7cf388d4456162dc95e0a68))
 - 背景透過テーマを作りなおしました (Thanks! [@ka_ri_n@foresdon.jp](https://foresdon.jp/@ka_ri_n))
 
 ## というわけで……
