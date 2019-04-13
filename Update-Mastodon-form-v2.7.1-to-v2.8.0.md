@@ -69,6 +69,8 @@ $ rbenv versions
 
 ### stop services
 
+i have changed the systemd service name. this is for don't stop services in production server with misunderstanding another environment servers.
+
 run as root:
 
 ```
@@ -92,7 +94,7 @@ run as root:
 
 get backups to some other remote box with scp. get /home/mastodon/live/.env.production too if need.
 
-:information_source: `redis-cli lastsave` returns timestamp of last save to file. if timestamp changed after `redis-cli bgsave`, saving is completed.
+:information_source: `redis-cli lastsave` returns timestamp when last saving data to file. if timestamp changed after `redis-cli bgsave`, saving is completed.
 
 
 ### get snapshot
@@ -116,6 +118,8 @@ run as root:
 ```
 
 ### update mastodon
+
+`current-foresdon` is my customized branch. if your repository tracks the tootsuite/mastodon, you must checkout `v2.8.0` instead of `current-foresdon`.
 
 run as mastodon user:
 
