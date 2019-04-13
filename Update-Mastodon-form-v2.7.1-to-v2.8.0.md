@@ -6,5 +6,14 @@
 
 ### need
 
-- update ruby to v2.6.1
+- update ruby from v2.6.0 to v2.6.1
 
+## install ruby v2.6.1 with rbenv
+
+```
+$ cd ~/.rbenv/plugins/
+```
+
+## backup postgresql and redis
+
+## 
