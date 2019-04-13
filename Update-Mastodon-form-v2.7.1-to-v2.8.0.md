@@ -1,0 +1,1 @@
+:information_source: Because foresdon.jp is a customized Mastodon server, use v2.7.1 as update base.
