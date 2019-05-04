@@ -24,14 +24,14 @@ UBUNTU_CODENAME=bionic
 
 ### update Mastodon partially
 
-`current-foresdon` is my customized branch. if your repository tracks the tootsuite/mastodon, you must checkout `v2.8.1` instead of `current-foresdon`.
+`current-foresdon` is my customized branch. if your repository tracks the tootsuite/mastodon, you must run `git checkout v2.8.1` instead of `git pull`.
 
 run as mastodon user:
 
 ```
 $ cd ~/live
 $ git fetch
-$ git checkout current-foresdon
+$ git pull
 $ bundle install
 $ yarn install --pure-lockfile
 $ RAILS_ENV=production bundle exec rails assets:precompile
