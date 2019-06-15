@@ -54,6 +54,7 @@ run as root:
 ```
 # apt update
 # apt upgrade
+# systemctl reboot
 # apt autoremove
 # systemctl reboot
 ```
