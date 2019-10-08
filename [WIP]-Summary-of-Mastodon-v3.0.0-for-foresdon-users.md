@@ -59,4 +59,4 @@ v3.0.0 からもこの動作は基本的には変わらないんですが、自�
 
 ## 今回のケダマえらいっ！
 
-[PR11534](https://github.com/tootsuite/mastodon/pull/11534)
+- Fix some emojis in profile metadata labels are not emojified.([kedamaDQ](https://github.com/tootsuite/mastodon/pull/11534))
