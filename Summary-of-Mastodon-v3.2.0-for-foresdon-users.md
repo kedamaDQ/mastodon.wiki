@@ -28,7 +28,7 @@
 
 ## WebUI で絵文字を連続して入力できるようになりました(いい地味！🎉)
 
-絵文字ピッカーの絵文字を Ctrl + Click することで、絵文字を連続して入力できるようになりました！
+絵文字ピッカーの絵文字を Ctrl + Click (Win / Linux) / Command + Click (Mac) することで、絵文字を連続して入力できるようになりました！
 
 ![continuous-emoji](https://user-images.githubusercontent.com/32974885/88534102-532b7f80-d042-11ea-9765-cc1439522a42.gif)
 
