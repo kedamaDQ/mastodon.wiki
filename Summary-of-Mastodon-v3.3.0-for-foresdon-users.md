@@ -71,7 +71,7 @@ WebUI でハッシュタグを入力する時に、をのトゥートが「公�
 
 ![non-ascii-hastag](https://user-images.githubusercontent.com/32974885/103258842-37a21780-49da-11eb-91a2-efe7abbc984f.gif)
 
-……したんですが、この修正を当てることで Android版 Firefox で WebUI が壊れるというバグを仕込みました 😇 
+……したんですが、この修正の副作用で Android版 Firefox で WebUI が壊れたり lint に引っかかったり色々アレでした 😇 
 
 っ ょ ぃ 人 に修正してもらって Got KOTONAKI になっています……いや、master 追従鯖にはご迷惑をお掛けしました。
 
