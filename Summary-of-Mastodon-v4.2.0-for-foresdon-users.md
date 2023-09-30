@@ -146,4 +146,4 @@ https://github.com/kedamaDQ/mastodon/assets/32974885/73ec993c-8047-4f5f-b5ca-6e1
 
 ## というわけで
 
-v3.3.0 でもいつもどおり、他にもたくさんの直接見えない修正や変更、機能追加が行なわれています！興味のある方は[本家リリースノート](https://github.com/tootsuite/mastodon/releases/tag/v3.3.0)を覗いてみてください♪
+v4.2.0 でもいつもどおり、他にもたくさんの直接見えない修正や変更、機能追加が行なわれています！興味のある方は[本家リリースノート](https://github.com/tootsuite/mastodon/releases/tag/v4.2.0)を覗いてみてください♪
